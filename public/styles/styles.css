@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/*Header Navbar*/
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 200px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.nav-links .publish-btn {
+  padding: 10px;
+  border: 2px black solid;
+  text-decoration: none;
+  border-radius: 10px;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: bolder;
+}
+
+/*Create Posts*/
+
+.post-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.post-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  gap: 20px;
+}
+
+.post-container form h1 {
+  text-align: left;
+  align-self: flex-start;
+}
+
+.post-container form input[type="submit"] {
+  text-align: right;
+  align-self: flex-end;
+}
+
+.post-container form #posts-content {
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  resize: none;
+}
