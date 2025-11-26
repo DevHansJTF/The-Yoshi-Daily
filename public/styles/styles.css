@@ -66,3 +66,18 @@ body {
   height: 300px;
   resize: none;
 }
+
+/*Show Posts*/
+.posts-section {
+  width: 100%;
+  padding-left: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  text-align: center;
+}
+
+.posts-section .posts {
+  padding-left: 2%;
+}
